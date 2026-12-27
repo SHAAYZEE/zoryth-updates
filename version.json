@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "datum": "2026-12-27",
+  "huelle": 3,
+  "neu": [
+    "Blöcke markieren: rechte Maustaste ziehen, die Figur baut sie ab.",
+    "Spitzhacke, Stiefel und Lampe lassen sich im Rucksack verbessern.",
+    "Hinweise zeigen dir, welche Taste wo was macht. Aus geht das in der Pause."
+  ],
+  "spiel": {
+    "datei": "spiel-0.5.0.asar",
+    "groesse": 1803016,
+    "sha512": "1170181b7eb317d1f2bac4b13f209f46247486e9675512454250c6be04c02ba9ec35d86dea025ca21b438b40d876d71f688bd5cdb0b44457a4e4dd811f7be289"
+  }
+}
