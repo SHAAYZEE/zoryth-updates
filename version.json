@@ -1,15 +1,18 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Neu: die Ausweichrolle auf Strg. Solange du rollst, trifft dich nichts. Mit A oder D bestimmst du die Richtung, sonst rollst du von allein vom Angreifer weg.",
-    "Holt ein Naturwesen aus, springt über ihm ein gelbes Ausrufezeichen auf. Das ist der Moment zum Ausweichen.",
-    "Die Taste kannst du wie alle anderen in der Pause unter „Steuerung“ ändern."
+    "Das Bergwerk hat jetzt vier Menüs nebeneinander: Minenarbeiter, Lager, Schmelzofen und Dampfkessel. Du wechselst mit einem Klick, mit den Pfeiltasten links und rechts oder mit dem Mausrad über den Reitern.",
+    "Neu: ein richtiges Lager, geordnet nach Stein, Kohle, Kupfer, Eisen und allem anderen. „Rein“ legt etwas aus dem Rucksack hinein, „raus“ holt es zurück. Jedes Fach fasst fünfmal so viel wie vorher.",
+    "Der Schmelzofen zeigt von links nach rechts, was passiert: Erz, Ofen, fertige Barren. Die Barren nimmst du gleich dort heraus.",
+    "Bei den Minenarbeitern siehst du einen Schnitt durch die Erde, in dem der Aufzug mitfährt.",
+    "Neu: die Lupe. Im Rucksack und im Craftbuch rollt sie sich zum Suchfeld aus. Reiter gleiten jetzt, und Schalter haben Schwung.",
+    "Zusammen spielen: Ein Doppelklick eines Gastes zählt am Bergwerk nichts mehr doppelt."
   ],
   "spiel": {
-    "datei": "spiel-0.12.0.asar",
-    "groesse": 2116185,
-    "sha512": "b5f69a9ab341f228a6191312698c120a3de889df712117e9024804e155e07e2525faa1a008a1ca934e5453785d534b0ee02ffdcf5cfd4c734a37c93b64167cc5"
+    "datei": "spiel-0.13.0.asar",
+    "groesse": 2140263,
+    "sha512": "e87f86d711b7f4af57d17a730d3c57dccfa47c67899416d6386dd3d2f97215caf95e17ce7681c9caa4ae645a179e75d73751b16c62217b0a3067388f51c61aeb"
   }
 }
