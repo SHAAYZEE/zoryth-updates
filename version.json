@@ -1,15 +1,18 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Zusammen spielen: Lade bis zu drei Freunde mit einem Code in deine Welt ein. Allein geht es dort jederzeit weiter.",
-    "Beim ersten Start gibst du dir einen Namen und eine Jackenfarbe. Der Name steht über deiner Figur.",
-    "Mehrere Welten: Im Menü unter „Welten“ fängst du neue an, benennst sie um und wechselst hin und her."
+    "Am Bergwerk gehen Rucksack und Bergwerk jetzt nebeneinander auf. Der Rucksack zeigt Schritt für Schritt, was dir für den gewählten Ausbau noch fehlt.",
+    "Neu: der Bogen. Er liegt mit dem Schwert auf 1, noch einmal 1 wechselt. Gedrückt halten spannt, loslassen schießt.",
+    "In der Erde stecken verschüttete Tunnel mit Truhen, auch in deiner alten Welt. In der Nähe zeigt Funke dir die Richtung.",
+    "Naturwesen haben Stufen: Je weiter draußen und je tiefer, desto stärker. Zu Hause und im Bergwerk greift dich niemand mehr an.",
+    "Hintergrund und Blöcke sind klar zu unterscheiden, Ziele zählen mit, und wer satt ist, heilt viel schneller.",
+    "Das Bergwerk-Fenster springt nicht mehr, und die Grafikkarte hat deutlich weniger zu tun."
   ],
   "spiel": {
-    "datei": "spiel-0.10.0.asar",
-    "groesse": 2076935,
-    "sha512": "c1eb66b02442c89cb396abb309a129a95f94344386511a74e515706913d353eb00e14f1ebabdd78664f57049d13116eeb5618f73661af5ffbd185486ffb747a4"
+    "datei": "spiel-0.11.0.asar",
+    "groesse": 2111409,
+    "sha512": "ac5508b20a8de72c95a0274123d6c53c33d003cba65724fcd39b846aeb99c2d906da11211d55efa00318decc7a0ffcf6e5ebbe891473ffa4309d9af549ca8889"
   }
 }
