@@ -1,15 +1,16 @@
 {
-  "version": "0.6.0",
-  "datum": "2026-12-27",
+  "version": "0.8.0",
+  "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Neuer Himmel mit echter Lichtstreuung, Lichtstrahlen und Morgennebel.",
-    "Eigene Farbstimmung für jede Tageszeit, dazu Bewegungsunschärfe.",
-    "Neues, schlichtes Startmenü mit eigenen Seiten für Einstellungen und Steuerung."
+    "Schwert auf 1, Spitzhacke auf 2. Nachts und in dunklen Höhlen tauchen Naturwesen auf.",
+    "Ganz im Westen schläft Moosrücken, der erste Hüter. Befreist du ihn, bekommst du seine Sternlinse.",
+    "Rüstung in vier Stufen, dazu Hunger, Kochen und Tiere, die weiter draußen leben.",
+    "Craftbuch mit P: Es zeigt, woraus du alles machst und wo du es findest."
   ],
   "spiel": {
-    "datei": "spiel-0.6.0.asar",
-    "groesse": 1820775,
-    "sha512": "ba140c815e3bca3d9d02f5a5619a8e43fdc38254b1b8f1ebc88868b9870306010f5283538556711a836fad06eb1c8eaee3203da2c697139c824ee58b46cf669d"
+    "datei": "spiel-0.8.0.asar",
+    "groesse": 1913564,
+    "sha512": "7f990d7dcaae0b68c5a04a39d16f3d25397e2a2e913da9c7e5610535a51aca3c4a60794129a22b2024a836ad06cc72278463118e0fe328b940c42bda53b3f84c"
   }
 }
