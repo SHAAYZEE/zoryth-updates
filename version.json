@@ -1,18 +1,15 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Am Bergwerk gehen Rucksack und Bergwerk jetzt nebeneinander auf. Der Rucksack zeigt Schritt für Schritt, was dir für den gewählten Ausbau noch fehlt.",
-    "Neu: der Bogen. Er liegt mit dem Schwert auf 1, noch einmal 1 wechselt. Gedrückt halten spannt, loslassen schießt.",
-    "In der Erde stecken verschüttete Tunnel mit Truhen, auch in deiner alten Welt. In der Nähe zeigt Funke dir die Richtung.",
-    "Naturwesen haben Stufen: Je weiter draußen und je tiefer, desto stärker. Zu Hause und im Bergwerk greift dich niemand mehr an.",
-    "Hintergrund und Blöcke sind klar zu unterscheiden, Ziele zählen mit, und wer satt ist, heilt viel schneller.",
-    "Das Bergwerk-Fenster springt nicht mehr, und die Grafikkarte hat deutlich weniger zu tun."
+    "Neu: die Ausweichrolle auf Strg. Solange du rollst, trifft dich nichts. Mit A oder D bestimmst du die Richtung, sonst rollst du von allein vom Angreifer weg.",
+    "Holt ein Naturwesen aus, springt über ihm ein gelbes Ausrufezeichen auf. Das ist der Moment zum Ausweichen.",
+    "Die Taste kannst du wie alle anderen in der Pause unter „Steuerung“ ändern."
   ],
   "spiel": {
-    "datei": "spiel-0.11.0.asar",
-    "groesse": 2111409,
-    "sha512": "ac5508b20a8de72c95a0274123d6c53c33d003cba65724fcd39b846aeb99c2d906da11211d55efa00318decc7a0ffcf6e5ebbe891473ffa4309d9af549ca8889"
+    "datei": "spiel-0.12.0.asar",
+    "groesse": 2116185,
+    "sha512": "b5f69a9ab341f228a6191312698c120a3de889df712117e9024804e155e07e2525faa1a008a1ca934e5453785d534b0ee02ffdcf5cfd4c734a37c93b64167cc5"
   }
 }
