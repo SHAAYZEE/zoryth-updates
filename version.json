@@ -1,18 +1,14 @@
 {
-  "version": "0.14.0",
+  "version": "0.14.1",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Die Menüs sind aufgeräumt: Alle Fenster haben denselben Aufbau, im Bergwerk siehst du beide Verbesserungen auf einen Blick, und Farbe gibt es nur noch dort, wo etwas zu tun ist.",
-    "Der Rucksack hat vier Seiten: Inhalt, Herstellen, Kochen und Ausrüstung. Der Inhalt ist geordnet wie das Lager.",
-    "Vorn und hinten sind klar zu unterscheiden: Die Landschaft in der Ferne ist blass und unscharf, und alles, worauf du stehst, hat eine helle Kante. Auch im Dunkeln.",
-    "Die Ausweichrolle ist schneller wieder bereit und geht jetzt auch in der Luft, einmal je Sprung.",
-    "Moosrücken ist schwerer: Seine Ranken halten mehr aus, je Pause fällt nur eine, und mit jeder wird er wilder.",
-    "Dafür schenkt er dir den Diamantbohrer, auch wenn du ihn schon einmal besiegt hast. Er gräbt am schnellsten und nimmt zur Seite gleich zwei Blöcke auf einmal."
+    "Behoben: Im Bergwerk lagen Zutaten und Knopf übereinander, sobald ein Ausbau vier Zutaten kostet. Reicht der Platz nicht, steht der Knopf jetzt in einer eigenen Zeile.",
+    "Behoben: Lange Namen und große Mengen passen überall in ihre Felder. Ab 10000 steht dort zum Beispiel 12k, im Rucksack zeigt dir die Maus die genaue Zahl."
   ],
   "spiel": {
-    "datei": "spiel-0.14.0.asar",
-    "groesse": 2144660,
-    "sha512": "f48ea80c171b212553f0bd5d06aced0e0c485802a39e1fef20f7611e3def12624b816a0a067dc4195766d009219317eb0dc615083930f030c9fbef52c8e9c116"
+    "datei": "spiel-0.14.1.asar",
+    "groesse": 2145034,
+    "sha512": "a7106373b28ffa4046ce69b4df6b994f3f5b3ece0f40692b10fb79e1bcb95b407fd2c9d9fc8f97557eff39d48dbf475ddbc71d92afe13a9e02623f1fed699c47"
   }
 }
