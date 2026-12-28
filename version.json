@@ -1,16 +1,15 @@
 {
-  "version": "0.8.0",
+  "version": "0.10.0",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Schwert auf 1, Spitzhacke auf 2. Nachts und in dunklen Höhlen tauchen Naturwesen auf.",
-    "Ganz im Westen schläft Moosrücken, der erste Hüter. Befreist du ihn, bekommst du seine Sternlinse.",
-    "Rüstung in vier Stufen, dazu Hunger, Kochen und Tiere, die weiter draußen leben.",
-    "Craftbuch mit P: Es zeigt, woraus du alles machst und wo du es findest."
+    "Zusammen spielen: Lade bis zu drei Freunde mit einem Code in deine Welt ein. Allein geht es dort jederzeit weiter.",
+    "Beim ersten Start gibst du dir einen Namen und eine Jackenfarbe. Der Name steht über deiner Figur.",
+    "Mehrere Welten: Im Menü unter „Welten“ fängst du neue an, benennst sie um und wechselst hin und her."
   ],
   "spiel": {
-    "datei": "spiel-0.8.0.asar",
-    "groesse": 1913564,
-    "sha512": "7f990d7dcaae0b68c5a04a39d16f3d25397e2a2e913da9c7e5610535a51aca3c4a60794129a22b2024a836ad06cc72278463118e0fe328b940c42bda53b3f84c"
+    "datei": "spiel-0.10.0.asar",
+    "groesse": 2076935,
+    "sha512": "c1eb66b02442c89cb396abb309a129a95f94344386511a74e515706913d353eb00e14f1ebabdd78664f57049d13116eeb5618f73661af5ffbd185486ffb747a4"
   }
 }
