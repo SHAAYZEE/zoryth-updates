@@ -1,18 +1,18 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Das Bergwerk hat jetzt vier Menüs nebeneinander: Minenarbeiter, Lager, Schmelzofen und Dampfkessel. Du wechselst mit einem Klick, mit den Pfeiltasten links und rechts oder mit dem Mausrad über den Reitern.",
-    "Neu: ein richtiges Lager, geordnet nach Stein, Kohle, Kupfer, Eisen und allem anderen. „Rein“ legt etwas aus dem Rucksack hinein, „raus“ holt es zurück. Jedes Fach fasst fünfmal so viel wie vorher.",
-    "Der Schmelzofen zeigt von links nach rechts, was passiert: Erz, Ofen, fertige Barren. Die Barren nimmst du gleich dort heraus.",
-    "Bei den Minenarbeitern siehst du einen Schnitt durch die Erde, in dem der Aufzug mitfährt.",
-    "Neu: die Lupe. Im Rucksack und im Craftbuch rollt sie sich zum Suchfeld aus. Reiter gleiten jetzt, und Schalter haben Schwung.",
-    "Zusammen spielen: Ein Doppelklick eines Gastes zählt am Bergwerk nichts mehr doppelt."
+    "Die Menüs sind aufgeräumt: Alle Fenster haben denselben Aufbau, im Bergwerk siehst du beide Verbesserungen auf einen Blick, und Farbe gibt es nur noch dort, wo etwas zu tun ist.",
+    "Der Rucksack hat vier Seiten: Inhalt, Herstellen, Kochen und Ausrüstung. Der Inhalt ist geordnet wie das Lager.",
+    "Vorn und hinten sind klar zu unterscheiden: Die Landschaft in der Ferne ist blass und unscharf, und alles, worauf du stehst, hat eine helle Kante. Auch im Dunkeln.",
+    "Die Ausweichrolle ist schneller wieder bereit und geht jetzt auch in der Luft, einmal je Sprung.",
+    "Moosrücken ist schwerer: Seine Ranken halten mehr aus, je Pause fällt nur eine, und mit jeder wird er wilder.",
+    "Dafür schenkt er dir den Diamantbohrer, auch wenn du ihn schon einmal besiegt hast. Er gräbt am schnellsten und nimmt zur Seite gleich zwei Blöcke auf einmal."
   ],
   "spiel": {
-    "datei": "spiel-0.13.0.asar",
-    "groesse": 2140263,
-    "sha512": "e87f86d711b7f4af57d17a730d3c57dccfa47c67899416d6386dd3d2f97215caf95e17ce7681c9caa4ae645a179e75d73751b16c62217b0a3067388f51c61aeb"
+    "datei": "spiel-0.14.0.asar",
+    "groesse": 2144660,
+    "sha512": "f48ea80c171b212553f0bd5d06aced0e0c485802a39e1fef20f7611e3def12624b816a0a067dc4195766d009219317eb0dc615083930f030c9fbef52c8e9c116"
   }
 }
