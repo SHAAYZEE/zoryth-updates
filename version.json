@@ -1,14 +1,14 @@
 {
-  "version": "0.14.1",
+  "version": "0.14.2",
   "datum": "2026-12-28",
   "huelle": 3,
   "neu": [
-    "Behoben: Im Bergwerk lagen Zutaten und Knopf übereinander, sobald ein Ausbau vier Zutaten kostet. Reicht der Platz nicht, steht der Knopf jetzt in einer eigenen Zeile.",
-    "Behoben: Lange Namen und große Mengen passen überall in ihre Felder. Ab 10000 steht dort zum Beispiel 12k, im Rucksack zeigt dir die Maus die genaue Zahl."
+    "Behoben: Das Bild füllt jetzt immer das ganze Fenster, auch wenn du es auf den zweiten Monitor schiebst, größer ziehst oder maximierst.",
+    "Kleine Fenster: Offene Menüs bekommen dort den ganzen Platz, und nichts wird mehr abgeschnitten. Mengen ab 100000 stehen in der Leiste unten kurz, zum Beispiel 119k."
   ],
   "spiel": {
-    "datei": "spiel-0.14.1.asar",
-    "groesse": 2145034,
-    "sha512": "a7106373b28ffa4046ce69b4df6b994f3f5b3ece0f40692b10fb79e1bcb95b407fd2c9d9fc8f97557eff39d48dbf475ddbc71d92afe13a9e02623f1fed699c47"
+    "datei": "spiel-0.14.2.asar",
+    "groesse": 2146196,
+    "sha512": "6747dcfeb2af1888903099e036772b5e11ba134594821ee73ecacf01a6befd2c9ecea42284c57b0c2e3e63f95e4696bf1fb3f20a4711383be08c0876c5f0bc41"
   }
 }
