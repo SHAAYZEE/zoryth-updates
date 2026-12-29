@@ -1,14 +1,18 @@
 {
-  "version": "0.14.2",
-  "datum": "2026-12-28",
+  "version": "0.17.0",
+  "datum": "2026-12-29",
   "huelle": 3,
   "neu": [
-    "Behoben: Das Bild füllt jetzt immer das ganze Fenster, auch wenn du es auf den zweiten Monitor schiebst, größer ziehst oder maximierst.",
-    "Kleine Fenster: Offene Menüs bekommen dort den ganzen Platz, und nichts wird mehr abgeschnitten. Mengen ab 100000 stehen in der Leiste unten kurz, zum Beispiel 119k."
+    "Neues Aussehen, modern und erwachsener: Figur, Schutzwesten, Waffen, Tiere, Wesen und Landschaft sind neu gemalt.",
+    "Die Sternwarte ist jetzt aus Beton, Glas und Holz. Das Bergwerk ist aus Stahl, und die Rostlinge sind kleine Roboter auf Ketten.",
+    "Neu: 87 Erfolge in fünf Kapiteln, mit T siehst du sie alle. Dafür gibt es Sterne, und die schalten Jacken und Farben für Funke frei.",
+    "Neu: Ausrüstung im Rucksack bis +5 aufwerten. Bis +3 klappt es immer, danach gehört Glück dazu. Kaputt geht dabei nichts.",
+    "Aufgewertete Teile glitzern, bei +5 am stärksten. Waffen leuchten ab +3, auch deine Freunde sehen das.",
+    "Die Menüs haben eine moderne Schrift und klare Farben. Neue Schächte und besiegte Wesen zählen jetzt bei den Erfolgen statt bei den Zielen."
   ],
   "spiel": {
-    "datei": "spiel-0.14.2.asar",
-    "groesse": 2146196,
-    "sha512": "6747dcfeb2af1888903099e036772b5e11ba134594821ee73ecacf01a6befd2c9ecea42284c57b0c2e3e63f95e4696bf1fb3f20a4711383be08c0876c5f0bc41"
+    "datei": "spiel-0.17.0.asar",
+    "groesse": 2254957,
+    "sha512": "0819aed2e42e6d633d3015e42f7fa2ab73127f948326fbb7b3fa033f5cdc08242b1748309d0a2b45f8a19d93b521afd419f512099d7e8e6b397eb4469b96116c"
   }
 }
